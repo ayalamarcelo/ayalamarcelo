@@ -6,7 +6,7 @@
 #!/bin/bash
 echo "Hello, there!"
 echo "I'm Marcelo, a Backend Developer."
-echo "My core focus is building scalable server-side systems, robust APIs, and efficient database architectures. ⚡️"
+echo "My core focus is building scalable server-side systems, robust APIs, and efficient database architectures"
 ```
 ```bash
 cat << EOT
